@@ -38,4 +38,4 @@ By default, all the items to observe are gathered in a unique window. If, for an
 
 ![Screenshot Split](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-split.png)
 
-Finally, one can use the `-w` option to define (in ms) the time to wait between the processing of two frames when the visualization is enabled. This time is given to the `waitKey()` function of OpenCV. Consequently, the 
+Finally, one can use the `-w` option to define (in ms) the time to wait between the processing of two frames when the visualization is enabled. This time is given to the `waitKey()` function of OpenCV. Consequently, the option `-w 0` means that you have to press any key to process the next frame. By default, the time is defined to 1 ms.
