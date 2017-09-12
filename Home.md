@@ -1,1 +1,5 @@
-Welcome to the labgen wiki!
+# LaBGen Wiki
+
+Welcome to the LaBGen wiki. Here are the different topics discussed on this wiki:
+
+Arguments of the program
