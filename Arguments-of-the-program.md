@@ -44,7 +44,7 @@ It is possible to customize the width and height of an image to visualize. For i
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -v -w 400 -h 400
 ```
 
-![Screenshot 400x400](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-split-400_400.png)
+![Screenshot 400x400](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-400_400.png)
 
 By adding the `-k` option, the aspect ratio is kept:
 
@@ -52,7 +52,7 @@ By adding the `-k` option, the aspect ratio is kept:
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -v -w 400 -h 400 -k
 ```
 
-![Screenshot 400x400 with aspect ratio kept](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-split-400_400-ratio.png)
+![Screenshot 400x400 with aspect ratio kept](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-400_400-ratio.png)
 
 Note that the `-w`, `-h`, `-k` options cannot be used with split windows (`-l`).
 
