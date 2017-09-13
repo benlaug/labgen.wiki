@@ -38,7 +38,7 @@ By default, all the items to observe are gathered in a unique window. If, for an
 
 ![Screenshot Split](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-split.png)
 
-It is possible to customize the width and height of an image to visualize. For instance, using the `-w` (to set the width) and `-h` (to set the height) options, one is able to resize each image to display in 400x400:
+It is possible to customize the width and height of an image to visualize. For instance, using the options `-w` (to set the width) and `-h` (to set the height), one is able to resize each image to display in 400x400:
 
 ```
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -v -w 400 -h 400
@@ -48,26 +48,20 @@ $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a fram
 
 By adding the `-k` option, the aspect ratio is kept:
 
-```
-$ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -v -w 400 -h 400 -k
-```
-
 ![Screenshot 400x400 with aspect ratio kept](https://github.com/benlaug/labgen/blob/master/.readme/screenshot-400_400-ratio.png)
 
-Note that the `-w`, `-h`, `-k` options cannot be used with split windows (`-l`).
-
-Last but not least, one is able to record the processing in a video file using the MJPEG codec embedded in an AVI container. The `-r` record option takes two parameters. The first one is the path of the recorded video file, the second one (which is optional) is the recording frame rate (set by default to 15 fps). Thus, using the following command, the processing is recorded at 15fps:
+Last but not least, one is able to record the processing in a video file using the MJPEG codec embedded in an AVI container. The `-r` record option takes two arguments. The first one is the path of the recorded video file, the second one (which is optional) is the recording frame rate (set by default to 15 fps). Thus, using the following command, the processing is recorded at 15 fps:
 
 ```
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -r path_to_recorded_video.avi
 ```
 
-while the processing is recorded at 26fps using the following one:
+while it is recorded at 26 fps using the following one:
 
 ```
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -r path_to_recorded_video.avi 26
 ```
 
-Note that the `-w` (width), `-h` (height), `-k` (keep aspect ration), and `-r` (record) options cannot be used with split windows (`-l`). It is not mandatory to enable visualization to record a video file. Furthermore, the `-r` (record) option can be combined with the `-w` (width), `-h` (height), and `-k` (keep aspect ration) options.
+Note that the options `-w` (set width), `-h` (set height), `-k` (keep aspect ratio), and `-r` (record) cannot be used with split windows (`-l`). It is not mandatory to enable visualization to record a video file. Furthermore, the `-r` (record) option can be combined with `-w` (width), `-h` (height), and `-k` (keep aspect ratio).
 
-Finally, one can use the `-t` option to define (in ms) the time to wait between the processing of two frames when the visualization is enabled. This time is given to the `waitKey()` function of OpenCV. Consequently, the option `-t 0` means that you have to press any key to process the next frame. By default, the time is defined to 1 ms.
+Finally, one can use the `-t` option to define (in ms) the time to wait between the processing of two frames when the visualization is enabled (this options has no impact on recording). This time is given to the `waitKey()` function of OpenCV. Consequently, the option `-t 0` means that you have to press any key to process the next frame. By default, the time is defined to 1 ms.
