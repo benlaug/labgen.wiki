@@ -24,7 +24,9 @@ and the universal set of parameters with the `-u` option and a chosen background
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference
 ```
 
-The following strings are accepted with the `-a` option: `frame_difference`, `mog_grimson`, `mog_zivkovic`, `pfinder`, `lbp`, `som_adaptive`, `vumeter`, `kde`, `sigma_delta`, `subsense`. Finally, one can observe the processing performed by LaBGen in graphical windows by adding the `-v` option:
+The following strings are accepted with the `-a` option: `frame_difference`, `mog_grimson`, `mog_zivkovic`, `pfinder`, `lbp`, `som_adaptive`, `vumeter`, `kde`, `sigma_delta`, `subsense`.
+
+One can observe the processing performed by LaBGen in a graphical window by adding the `-v` option:
 
 ```
 $ ./LaBGen-cli -i path_to_IBMtest2/IBMtest2_%6d.png -o my_output_path -u -a frame_difference -v
